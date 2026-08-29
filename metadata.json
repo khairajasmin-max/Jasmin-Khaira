@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "WanderAI - Editorial Travel & Itineraries",
+  "description": "AI-powered travel curation, smart budget estimations, bespoke itineraries, and trip management with an Artistic Flair editorial design.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
